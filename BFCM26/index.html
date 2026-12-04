@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HenGear BFCM 2026 Recap</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800;900&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* FTR Brand Guidelines v3.0: paper page, navy header, white cards, Gabarito / Figtree / IBM Plex Mono */
+:root{--navy:#0F1B2A;--navy2:#1B2D45;--paper:#F5F3EE;--sand:#EDEAE1;--white:#FFFFFF;--ink:#16191E;--bone:#F2F4F6;--orange:#F67A1C;--blue:#1273C8;--muted:#57606C;--dim:#9AA3AE;--line:#D6D1C2;--pale:#E8F1FA;--soft:#FDEEDF;--lime:#C6F432;--mgreen:#CBD79C}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Figtree,Arial,Helvetica,sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,22px) 64px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:500}
+header{background:var(--navy);color:var(--bone);padding:48px 0 44px}header .wrap{padding-bottom:0}
+.eyebrow{color:var(--dim)}
+h1{font-family:Gabarito,Arial,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(40px,6.4vw,72px);line-height:.92;letter-spacing:-.045em;margin:16px 0 18px;text-wrap:balance}
+h1 .hl{color:var(--lime)}
+.dates{color:var(--dim);font-size:15px;max-width:760px}
+h2{font-family:Gabarito,Arial,sans-serif;font-weight:800;font-size:clamp(24px,3vw,30px);line-height:1.1;margin:64px 0 16px;letter-spacing:-.01em}
+h3{font-family:Gabarito,Arial,sans-serif;font-weight:700;font-size:20px;margin:0 0 10px}
+.statement{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:28px 32px;margin-top:-28px;position:relative}
+.statement .mono{color:var(--orange);font-weight:600}
+.statement p{font-family:Gabarito,Arial,sans-serif;font-weight:800;font-size:clamp(20px,2.4vw,26px);line-height:1.25;margin:10px 0 0;max-width:900px}
+.record{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:20px;background:var(--white);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.rec{padding:20px 20px 18px;border-right:1px solid var(--line)}.rec:last-child{border-right:0}
+.rec .v{font-family:Gabarito,Arial,sans-serif;font-weight:800;font-size:clamp(30px,3.4vw,40px);line-height:1;margin:10px 0 8px;font-variant-numeric:tabular-nums}
+.rec:first-child .v{color:var(--orange)}
+.rec .l{color:var(--muted)}.rec .c{font-size:14px;color:var(--muted)}
+.up,.down{font-weight:600;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px 26px}
+.card ul{margin:0;padding-left:20px}.card li{margin:8px 0}
+.card .mono{color:var(--blue);display:block;margin-bottom:6px}
+svg{width:100%;height:auto;display:block}
+.gl{stroke:var(--line)}.yl,.xl{fill:var(--muted);font:500 10.5px "IBM Plex Mono",monospace;letter-spacing:.06em}.yl{text-anchor:end}.xl{text-anchor:middle;text-transform:uppercase}
+.b26{fill:var(--navy)}.b25{fill:var(--blue)}.bbf{fill:var(--orange)}.vl{fill:var(--ink);font:800 12px Gabarito,Arial,sans-serif;text-anchor:middle}
+.bl26{stroke:var(--navy);stroke-dasharray:5 4;opacity:.55}.bl25{stroke:var(--blue);stroke-dasharray:5 4;opacity:.7}
+.legend{display:flex;flex-wrap:wrap;gap:20px;color:var(--muted);margin:4px 0 10px}.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.tw{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:20px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 11px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+th{background:var(--navy);color:var(--bone);font:500 11px "IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.1em}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:180px}
+tr.grp td{background:var(--sand);font-family:Gabarito,Arial,sans-serif;font-weight:700;text-align:left}tr.muted td{color:var(--muted)}
+.sub{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--muted)}
+.lift td,.lift th{text-align:center}.lift td:first-child,.lift th:first-child,.lift td:last-child,.lift th:last-child{text-align:left;white-space:normal}
+.loss{font-weight:600}.chip{display:inline-block;background:var(--soft);color:var(--ink);font:600 10.5px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;border-radius:12px;padding:2px 8px;margin-left:6px;vertical-align:1px}
+.note{font-size:15px;color:var(--muted);max-width:900px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .mono{color:var(--blue)}
+@media print{body{background:#fff}.card,.tw,.record,.statement{break-inside:avoid}}
+</style></head><body>
+<header><div class="wrap">
+<div class="mono eyebrow">For The Record · Amazon event recap</div>
+<h1>HenGear<br><span class="hl">BFCM 2026</span> recap</h1>
+<div class="dates">Event: Thu Nov 19 to Cyber Monday Nov 30, 2026 (12 days). Normal day: Oct 22 to Nov 18, 2026. Account: POD 4 | HenGear, US.</div>
+</div></header>
+<div class="wrap">
+<div class="statement"><div class="mono">For The Record:</div><p>HenGear sold $74,047 over BFCM 2026 on 400 units, with $6,072 in profit. Cyber Monday was the peak at $18,091, 16.9× a normal day, and ads ran at 6.1% ACOS.</p></div>
+<div class="record">
+<div class="rec"><div class="mono l">Event sales</div><div class="v">$74,047</div><div class="c">Avg day $6,171. No 2025 sales</div></div>
+<div class="rec"><div class="mono l">Units</div><div class="v">400</div><div class="c">Normal period: 174 units</div></div>
+<div class="rec"><div class="mono l">Avg event day</div><div class="v">$6,171</div><div class="c">5.77× a normal day</div></div>
+<div class="rec"><div class="mono l">PPC spend</div><div class="v">$1,709</div><div class="c">$142 a day, +51% vs normal</div></div>
+<div class="rec"><div class="mono l">TACOS</div><div class="v">2.3%</div><div class="c">Normal days: 8.8%</div></div>
+<div class="rec"><div class="mono l">Profit</div><div class="v">$6,072</div><div class="c">Normal days: $8,724 over 28 days</div></div>
+</div>
+
+<h2>Where the account was going in</h2>
+<div class="two">
+<div class="card"><span class="mono">Before the event</span><h3>The starting point</h3><ul>
+<li>In the 28 days before the event, sales averaged $1,069 a day, with $94 a day in ad spend.</li>
+<li>Those 28 days produced $29,929 in sales, $174 units, and a TACOS of 8.8%.</li>
+</ul></div>
+<div class="card"><span class="mono">During the event</span><h3>How the event helped</h3><ul>
+<li>Sales a day rose from $1,069 to $6,171, a 5.77× lift.</li>
+<li>Organic share held at 62%, so the event brought in sales that did not depend on ads.</li>
+</ul></div>
+</div>
+
+<h2>Day by day</h2>
+<div class="legend"><span><span class="sw" style="background:#0F1B2A"></span>2026 sales</span><span><span class="sw" style="background:#F67A1C"></span>Black Friday 2026</span><span>Dashed line: normal day ($1,068.89)</span></div>
+<div class="card"><svg viewBox="0 0 760 272" role="img" aria-label="Daily sales for HenGear, BFCM 2026"><line x1="52" x2="750" y1="226.0" y2="226.0" stroke="#D6D1C2" stroke-width="1"/><text x="46" y="230.0" text-anchor="end" font-size="11" fill="#57606C">$0k</text><line x1="52" x2="750" y1="177.8" y2="177.8" stroke="#D6D1C2" stroke-width="1"/><text x="46" y="181.8" text-anchor="end" font-size="11" fill="#57606C">$5k</text><line x1="52" x2="750" y1="129.6" y2="129.6" stroke="#D6D1C2" stroke-width="1"/><text x="46" y="133.6" text-anchor="end" font-size="11" fill="#57606C">$10k</text><line x1="52" x2="750" y1="81.5" y2="81.5" stroke="#D6D1C2" stroke-width="1"/><text x="46" y="85.5" text-anchor="end" font-size="11" fill="#57606C">$15k</text><line x1="52" x2="750" y1="33.3" y2="33.3" stroke="#D6D1C2" stroke-width="1"/><text x="46" y="37.3" text-anchor="end" font-size="11" fill="#57606C">$20k</text><rect x="64.0" y="177.2" width="34" height="48.8" fill="#0F1B2A"><title>Nov 19: $5,067.80</title></rect><text x="81.1" y="173.2" text-anchor="middle" font-size="10" fill="#16191E">$5.1k</text><text x="81.1" y="240" text-anchor="middle" font-size="10" fill="#57606C">Thu</text><text x="81.1" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 19</text><rect x="122.2" y="179.2" width="34" height="46.8" fill="#0F1B2A"><title>Nov 20: $4,861.40</title></rect><text x="139.2" y="175.2" text-anchor="middle" font-size="10" fill="#16191E">$4.9k</text><text x="139.2" y="240" text-anchor="middle" font-size="10" fill="#57606C">Fri</text><text x="139.2" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 20</text><rect x="180.3" y="182.3" width="34" height="43.7" fill="#0F1B2A"><title>Nov 21: $4,536.00</title></rect><text x="197.4" y="178.3" text-anchor="middle" font-size="10" fill="#16191E">$4.5k</text><text x="197.4" y="240" text-anchor="middle" font-size="10" fill="#57606C">Sat</text><text x="197.4" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 21</text><rect x="238.5" y="189.7" width="34" height="36.3" fill="#0F1B2A"><title>Nov 22: $3,770.40</title></rect><text x="255.6" y="185.7" text-anchor="middle" font-size="10" fill="#16191E">$3.8k</text><text x="255.6" y="240" text-anchor="middle" font-size="10" fill="#57606C">Sun</text><text x="255.6" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 22</text><rect x="296.7" y="179.3" width="34" height="46.7" fill="#0F1B2A"><title>Nov 23: $4,843.30</title></rect><text x="313.7" y="175.3" text-anchor="middle" font-size="10" fill="#16191E">$4.8k</text><text x="313.7" y="240" text-anchor="middle" font-size="10" fill="#57606C">Mon</text><text x="313.7" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 23</text><rect x="354.8" y="186.4" width="34" height="39.6" fill="#0F1B2A"><title>Nov 24: $4,114.10</title></rect><text x="371.9" y="182.4" text-anchor="middle" font-size="10" fill="#16191E">$4.1k</text><text x="371.9" y="240" text-anchor="middle" font-size="10" fill="#57606C">Tue</text><text x="371.9" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 24</text><rect x="413.0" y="195.9" width="34" height="30.1" fill="#0F1B2A"><title>Nov 25: $3,118.45</title></rect><text x="430.1" y="191.9" text-anchor="middle" font-size="10" fill="#16191E">$3.1k</text><text x="430.1" y="240" text-anchor="middle" font-size="10" fill="#57606C">Wed</text><text x="430.1" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 25</text><rect x="471.2" y="197.2" width="34" height="28.8" fill="#0F1B2A"><title>Nov 26: $2,984.50</title></rect><text x="488.2" y="193.2" text-anchor="middle" font-size="10" fill="#16191E">$3.0k</text><text x="488.2" y="240" text-anchor="middle" font-size="10" fill="#57606C">Thanks-</text><text x="488.2" y="252" text-anchor="middle" font-size="10" fill="#57606C">giving</text><rect x="529.3" y="113.2" width="34" height="112.8" fill="#F67A1C"><title>Nov 27: $11,709.30</title></rect><text x="546.4" y="109.2" text-anchor="middle" font-size="10" fill="#16191E">$11.7k</text><text x="546.4" y="240" text-anchor="middle" font-size="10" fill="#57606C">Black</text><text x="546.4" y="252" text-anchor="middle" font-size="10" fill="#57606C">Friday</text><rect x="587.5" y="200.1" width="34" height="25.9" fill="#0F1B2A"><title>Nov 28: $2,689.90</title></rect><text x="604.6" y="196.1" text-anchor="middle" font-size="10" fill="#16191E">$2.7k</text><text x="604.6" y="240" text-anchor="middle" font-size="10" fill="#57606C">Sat</text><text x="604.6" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 28</text><rect x="645.7" y="146.4" width="34" height="79.6" fill="#0F1B2A"><title>Nov 29: $8,261.00</title></rect><text x="662.8" y="142.4" text-anchor="middle" font-size="10" fill="#16191E">$8.3k</text><text x="662.8" y="240" text-anchor="middle" font-size="10" fill="#57606C">Sun</text><text x="662.8" y="252" text-anchor="middle" font-size="10" fill="#57606C">Nov 29</text><rect x="703.8" y="51.7" width="34" height="174.3" fill="#0F1B2A"><title>Nov 30: $18,090.60</title></rect><text x="720.9" y="47.7" text-anchor="middle" font-size="10" fill="#16191E">$18.1k</text><text x="720.9" y="240" text-anchor="middle" font-size="10" fill="#57606C">Cyber</text><text x="720.9" y="252" text-anchor="middle" font-size="10" fill="#57606C">Monday</text><line x1="52" x2="750" y1="215.7" y2="215.7" stroke="#0F1B2A" stroke-width="1" stroke-dasharray="4 3"/></svg></div>
+<p class="note">Cyber Monday was the peak at $18,091, 16.92× a normal day. Black Friday reached $11,709, 10.95× a normal day. Thanksgiving was the softest of the opening days at $2,984, 2.79× a normal day. Sales above a normal day appeared on every one of the twelve days.</p>
+
+<h2>How big was the lift?</h2>
+<div class="tw"><table class="lift">
+<tr><th>Compared with a normal day</th><th>2026</th><th>2025</th><th>Read</th></tr>
+<tr><td>Average event day (sales)</td><td>5.77×</td><td>No 2025 sales</td><td>$6,171 a day against $1,069 on a normal day.</td></tr><tr><td>Black Friday (sales)</td><td>10.95×</td><td>No 2025 sales</td><td>$11,709 on the day.</td></tr><tr><td>Cyber Monday (sales)</td><td>16.92×</td><td>No 2025 sales</td><td>$18,091 on the day, the peak of the event.</td></tr>
+</table></div>
+
+<h2>Product group</h2>
+<div class="tw"><table>
+<tr><th>Product</th><th>Sales, event</th><th>Sales, normal 28 days</th><th>Lift</th><th>TACOS, event</th><th>TACOS, normal</th><th>Profit, event</th></tr>
+<tr><td><b>HenGear Nesting Boxes</b><div class="sub">Parent B0GHSKHRH1</div></td><td>$72,464</td><td>$26,822</td><td>6.30×</td><td>2.2%</td><td>8.3%</td><td>$5,357</td></tr><tr><td><b>HenGear Nesting Pads</b><div class="sub">Parent B0GQCH87VQ</div></td><td>$1,249</td><td>$2,439</td><td>1.19×</td><td>9.9%</td><td>10.9%</td><td>$523</td></tr><tr><td><b>HenGear AutoRoost 2.0</b><div class="sub">Parent None</div></td><td>$334</td><td>$668</td><td>1.17×</td><td>1.4%</td><td>20.5%</td><td>$192</td></tr>
+</table></div>
+<p class="note">Lift is the event average day divided by the normal day for each group.</p>
+
+<h2>Child ASIN breakdown</h2>
+<div class="tw"><table>
+<tr><th>Product</th><th>Sales</th><th>Units</th><th>TACOS</th><th>ACOS</th><th>Break-even ACOS</th><th>Profit</th></tr>
+<tr class="grp"><td><b>HenGear Nesting Boxes</b></td><td><b>$72,464</b></td><td><b>355</b></td><td><b>2.2%</b></td><td><b>6.2%</b></td><td></td><td><b>$5,357</b></td></tr><tr><td style="padding-left:24px">Large<div class="sub">ASIN B0GGCXCY1D</div></td><td>$24,549</td><td>105</td><td>3.4%</td><td>7.8%</td><td>23.6%</td><td class="loss">−$1,511<span class="chip">loss</span></td></tr><tr><td style="padding-left:24px">Medium<div class="sub">ASIN B0GGDX1DKN</div></td><td>$18,998</td><td>92</td><td>2.7%</td><td>5.7%</td><td>30.9%</td><td>$2,447</td></tr><tr><td style="padding-left:24px">Small<div class="sub">ASIN B0GGD64D3B</div></td><td>$15,834</td><td>116</td><td>1.2%</td><td>4.3%</td><td>33.1%</td><td>$4,236</td></tr><tr><td style="padding-left:24px">XL<div class="sub">ASIN B0GGDJCSGL</div></td><td>$13,083</td><td>42</td><td>0.3%</td><td>3.5%</td><td>26.7%</td><td>$184</td></tr><tr class="grp"><td><b>HenGear Nesting Pads</b></td><td><b>$1,249</b></td><td><b>43</b></td><td><b>9.9%</b></td><td><b>5.5%</b></td><td></td><td><b>$523</b></td></tr><tr><td style="padding-left:24px">Large<div class="sub">ASIN B0GQCR9KPR</div></td><td>$570</td><td>19</td><td>2.0%</td><td>1.7%</td><td>38.3%</td><td>$292</td></tr><tr><td style="padding-left:24px">XL<div class="sub">ASIN B0GQCHL6F4</div></td><td>$339</td><td>8</td><td>5.8%</td><td>6.0%</td><td>42.8%</td><td>$154</td></tr><tr><td style="padding-left:24px">Small<div class="sub">ASIN B0GQDG6WKP</div></td><td>$240</td><td>12</td><td>17.2%</td><td>9.9%</td><td>40.0%</td><td>$73</td></tr><tr><td style="padding-left:24px">Medium<div class="sub">ASIN B0GQDKC4V8</div></td><td>$100</td><td>4</td><td>51.5%</td><td>6.0%</td><td>41.0%</td><td>$5</td></tr><tr class="grp"><td><b>HenGear AutoRoost 2.0</b></td><td><b>$334</b></td><td><b>2</b></td><td><b>1.4%</b></td><td><b>0.9%</b></td><td></td><td><b>$192</b></td></tr><tr><td style="padding-left:24px">Standalone ASIN<div class="sub">ASIN B0H38FCJT6</div></td><td>$334</td><td>2</td><td>1.4%</td><td>0.9%</td><td>44.0%</td><td>$192</td></tr>
+</table></div>
+
+<h2>Wins and watch-outs</h2>
+<div class="two">
+<div class="card"><span class="mono">What worked</span><h3>Wins</h3><ul>
+<li><b>Ads ran far under break-even.</b> ACOS was 6.1% across the event, against 22.2% on normal days.</li><li><b>Organic share was 62%</b>, up from 60% on normal days, so most sales did not depend on ads.</li><li><b>Cyber Monday carried the event</b> at $18,091, 16.9× a normal day.</li><li><b>Nest Box Medium and Small</b> made $6,683 in profit between them.</li>
+</ul></div>
+<div class="card"><span class="mono">What to fix</span><h3>Watch-outs</h3><ul>
+<li><b>Nest Box Large lost $1,511</b> on $24,549 in sales, even though its ACOS of 7.8% sits under its 23.6% break-even.</li><li><b>Nest Pads ad sales do not reconcile.</b> Pad ad sales were $2,267 against $1,249 in total sales, so pad ad figures need checking before they guide decisions.</li><li><b>Event ad spend rose 51% a day</b> over normal days, from $94 to $142.</li><li><b>Thanksgiving was the weakest opening day</b> at $2,984, while Saturday November 28 dropped to $2,690 after the Black Friday spike.</li>
+</ul></div>
+</div>
+
+<h2>Next steps</h2>
+<div class="card"><ul>
+<li>Check the Nest Box Large profit of −$1,511 before any change, since ads on that ASIN run well under break-even.</li><li>Scale spend on Nest Box Medium, Small and XL. Their ACOS sits between 3.5% and 5.7%, far under break-even.</li><li>Reconcile the Nest Pads ad attribution before setting pad budgets.</li><li>Test a higher budget on AutoRoost 2.0, which ran at 0.9% ACOS against a 44% break-even.</li>
+</ul></div>
+
+<footer>
+<b>Data and notes.</b> Sales, units, PPC spend, PPC sales and profit come from Scale Insights (US, data through Nov 30, 2026). Scale Insights shows no sales for this account in the 2025 event window (Nov 20 to Dec 1, 2025) or the 2025 normal period (Oct 23 to Nov 19, 2025), so no year-over-year comparison is shown. "Normal day" is the average of the 28 days before the event (Oct 22 to Nov 18, 2026). Lift is the event average day divided by the normal day. TACOS is PPC spend divided by total sales. ACOS is PPC spend divided by PPC sales. Break-even ACOS is the profit margin before ads for each ASIN, as reported by Scale Insights. Slack context was not pulled.<br><br><span class="mono">Prepared by For The Record (FTR)</span>
+</footer>
+</div></body></html>
